@@ -1,4 +1,4 @@
-import os
+﻿import os
 import sqlite3
 import uuid
 from datetime import datetime, timezone
@@ -18,7 +18,10 @@ except ImportError:
 
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
-DB_PATH = BASE_DIR / "nexa.db"
+if os.getenv("VERCEL"):
+    DB_PATH = Path("/tmp/nexa.db")
+else:
+    DB_PATH = BASE_DIR / "nexa.db"
 MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 SYSTEM_PROMPT = """You are Nexa, a professional enterprise customer support assistant.
 Be warm, concise, accurate, and solution-oriented. Ask one clear follow-up question
@@ -315,3 +318,4 @@ def export_data():
         messages = [dict(row) for row in conn.execute("SELECT * FROM messages")]
         articles = [dict(row) for row in conn.execute("SELECT * FROM knowledge_articles")]
     return {"conversations": conversations, "messages": messages, "knowledge_articles": articles}
+
