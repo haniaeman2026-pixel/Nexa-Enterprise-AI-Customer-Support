@@ -1,10 +1,13 @@
 # Nexa | Enterprise AI Customer Support
 
+![Nexa Animated Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:9B83C5,50:C9B9E8,100:F1EAFB&text=NEXA&fontColor=4B3B68&fontSize=75&fontAlignY=38&desc=Enterprise%20AI%20Customer%20Support&descAlignY=58&descSize=19)
 
+![Animated Introduction](https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=24&duration=2500&pause=900&color=9B83C5&center=true&vCenter=true&width=750&lines=Intelligent+Customer+Support;AI-Powered+Conversations;Smarter+Support.+Better+Experiences)
 
-
-
-\<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge](https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge)" alt="Groq AI"> \</p>
+[![LIVE DEMO](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge&logo=vercel&logoColor=white)](https://nexa-enterprise-ai-customer-support.vercel.app/)
+![Python](https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge&logo=fastapi&logoColor=white)
+![Groq](https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge)
 
 **An AI-powered customer support platform built to make customer conversations smarter, faster, and more organized.**
 
