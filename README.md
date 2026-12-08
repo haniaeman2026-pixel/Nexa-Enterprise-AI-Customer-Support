@@ -6,9 +6,7 @@
 
 \<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo"/>   \</a>   \<img src="[https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>   \<img src="[https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge](https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge)" alt="Groq AI"/> \</p>
 
-\<p align="center">
-&#x20; \<strong>An AI-powered customer support platform built to make customer conversations smarter, faster, and more organized.\</strong>
-\</p>
+\<p align="center">   \<strong>An AI-powered customer support platform built to make customer conversations smarter, faster, and more organized.\</strong> \</p>
 
 ---
 
@@ -47,9 +45,7 @@ The platform integrates the Groq API with a FastAPI backend to deliver an intell
 
 ## ✦ Application Preview
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&height=4&color=0:9B83C5,100\:E8DDF7](https://capsule-render.vercel.app/api?type=rect\&height=4\&color=0:9B83C5,100\:E8DDF7)" width="85%" alt="Lavender Divider"/>
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&height=4&color=0:9B83C5,100\:E8DDF7](https://capsule-render.vercel.app/api?type=rect\&height=4\&color=0:9B83C5,100\:E8DDF7)" width="85%" alt="Lavender Divider"/> \</p>
 
 The Nexa interface follows a soft lavender, cream, and purple visual direction, creating a clean and professional customer support experience.
 
@@ -57,11 +53,7 @@ The Nexa interface follows a soft lavender, cream, and purple visual direction, 
 
 ## ✦ Live Deployment
 
-\<p align="center">
-&#x20; \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Open Live Application"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Open Live Application"/>   \</a> \</p>
 
 **Live Application:**
 [https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)
@@ -168,6 +160,4 @@ Nexa-Enterprise-AI-Customer-Support/
 
 \<p align="center">   \<sub>Designed and developed with a focus on intelligent customer experiences.\</sub> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0\:F1EAFB,100:9B83C5](https://capsule-render.vercel.app/api?type=waving\&height=100\&section=footer\&color=0\:F1EAFB,100:9B83C5)" width="100%" alt="Lavender Footer"/>
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0\:F1EAFB,100:9B83C5](https://capsule-render.vercel.app/api?type=waving\&height=100\&section=footer\&color=0\:F1EAFB,100:9B83C5)" width="100%" alt="Lavender Footer"/> \</p>
