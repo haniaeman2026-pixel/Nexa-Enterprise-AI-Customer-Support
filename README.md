@@ -154,12 +154,18 @@ Nexa-Enterprise-AI-Customer-Support/
 - Advanced support automation
 
 ---
+---
 
-## ✦ Developer
+## ✦ Developed By
 
+![Developed by Hania Eman](https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7656A8,50:9B83C5,100:E8DDF7&text=Developed%20by%20Hania%20Eman&fontColor=FFFFFF&fontSize=32&fontAlignY=48&animation=fadeIn)
 
+![AI Developer](https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=2500&pause=1000&color=9B83C5&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science;Python+Development;Generative+AI+Enthusiast)
 
-**AI & Data Science | Python Development | Generative AI**
+<p align="center">
+  <a href="https://github.com/haniaeman2026-pixel">GitHub Profile</a>
+  &nbsp; • &nbsp;
+  <a href="https://nexa-enterprise-ai-customer-support.vercel.app/">Live Project</a>
+</p>
 
-[GitHub Profile](https://github.com/haniaeman2026-pixel) · [Live Project](https://nexa-enterprise-ai-customer-support.vercel.app/)
-
+![Lavender Footer](https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:F1EAFB,100:9B83C5)
