@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Nexa | Support Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="overview">
+      <span class="brand-logo">N</span>
+      <span><strong>NEXA</strong><small>SUPPORT INTELLIGENCE</small></span>
+    </a>
+
+    <button class="workspace-switch" id="workspace-switch">
+      <span class="workspace-icon">A</span>
+      <span><strong>Acme Workspace</strong><small>Enterprise workspace</small></span>
+      <span class="chevron">⌄</span>
+    </button>
+
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="navigation">
+      <button class="nav-item active" data-page="overview"><span>▦</span>Overview</button>
+      <button class="nav-item" data-page="conversations"><span>▤</span>Conversations <b id="nav-conversation-count">0</b></button>
+      <button class="nav-item" data-page="analytics"><span>▥</span>Analytics</button>
+      <button class="nav-item" data-page="knowledge"><span>◇</span>Knowledge base</button>
+    </nav>
+
+    <div class="nav-label">MANAGE</div>
+    <nav class="navigation">
+      <button class="nav-item" data-page="customers"><span>♙</span>Customers</button>
+      <button class="nav-item" data-page="settings"><span>⚙</span>Settings</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="agent-card">
+        <div class="agent-icon">✧</div>
+        <div><strong>Nexa AI Agent</strong><small id="sidebar-ai-status">Checking connection...</small><small id="sidebar-model">AI assistant</small></div>
+        <span class="online-dot" id="sidebar-dot"></span>
+      </div>
+      <div class="sidebar-footer">
+        <span class="user-avatar">HE</span>
+        <span><strong>Workspace Admin</strong><small>Administrator</small></span>
+        <button id="sidebar-theme" title="Toggle theme">◐</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <div class="breadcrumbs"><span>Workspace</span><i>/</i><strong id="breadcrumb">Overview</strong></div>
+      <div class="top-actions">
+        <span class="system-status"><i id="status-dot"></i><span id="ai-status">Checking system</span></span>
+        <button class="icon-button" id="refresh-button" title="Refresh">↻</button>
+        <button class="icon-button" id="theme-toggle" title="Toggle dark mode">◐</button>
+        <button class="user-avatar small" id="profile-button">HE</button>
+      </div>
+    </header>
+
+    <div class="page-content">
+
+      <!-- OVERVIEW -->
+      <section class="page active" id="page-overview">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">SUPPORT OPERATIONS</div>
+            <h1>Good afternoon, Admin <span class="sparkle">✦</span></h1>
+            <p>Monitor customer conversations and support activity from one workspace.</p>
+          </div>
+          <div class="heading-actions">
+            <button class="button secondary" id="export-button">↓ Export</button>
+            <button class="button primary" id="create-conversation">＋ New conversation</button>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-top"><span>Total conversations</span><i class="stat-icon purple">▤</i></div>
+            <strong id="total-count">0</strong><small>Saved workspace records</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Open conversations</span><i class="stat-icon blue">◷</i></div>
+            <strong id="open-count">0</strong><small>Currently active</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Pending</span><i class="stat-icon amber">◌</i></div>
+            <strong id="pending-count">0</strong><small>Awaiting follow-up</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Resolved</span><i class="stat-icon green">✓</i></div>
+            <strong id="resolved-count">0</strong><small>Marked resolved</small>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel recent-panel">
+            <div class="panel-heading">
+              <div><h2>Recent conversations</h2><p>Latest customer support activity</p></div>
+              <button class="text-button" data-page="conversations">View all →</button>
+            </div>
+            <div id="recent-list" class="recent-list">
+              <div class="loading-state">Loading conversations...</div>
+            </div>
+          </section>
+
+          <div class="right-column">
+            <section class="panel insights-panel">
+              <div class="panel-heading"><div><h2>AI insights</h2><p>Workspace signals</p></div><span class="sparkle">✧</span></div>
+              <div class="insight-row">
+                <span class="insight-icon purple">✧</span>
+                <div><strong>AI assistant</strong><small id="insight-model">Checking configuration...</small></div>
+              </div>
+              <div class="insight-row">
+                <span class="insight-icon blue">▤</span>
+                <div><strong>Conversation memory</strong><small>Messages are stored with each conversation.</small></div>
+              </div>
+              <div class="insight-row">
+                <span class="insight-icon green">✓</span>
+                <div><strong>Secure configuration</strong><small>API credentials stay server-side in environment variables.</small></div>
+              </div>
+            </section>
+
+            <section class="panel quick-panel">
+              <div class="panel-heading"><div><h2>Quick actions</h2><p>Support workflows</p></div></div>
+              <button class="quick-action" id="quick-create"><span class="quick-icon">＋</span><span><strong>Create conversation</strong><small>Start a customer thread</small></span><b>→</b></button>
+              <button class="quick-action" data-page="customers"><span class="quick-icon">♙</span><span><strong>Customer directory</strong><small>Review customer activity</small></span><b>→</b></button>
+              <button class="quick-action" data-page="analytics"><span class="quick-icon">▥</span><span><strong>View analytics</strong><small>Explore support metrics</small></span><b>→</b></button>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONVERSATIONS -->
+      <section class="page hidden" id="page-conversations">
+        <div class="page-heading">
+          <div><div class="eyebrow">CUSTOMER SUPPORT</div><h1>Conversations</h1><p>Manage customer conversations and respond with Nexa AI.</p></div>
+          <button class="button primary" id="conversation-new">＋ New conversation</button>
+        </div>
+        <div class="conversation-layout">
+          <section class="panel conversation-list-panel">
+            <div class="list-toolbar">
+              <input id="conversation-search" type="search" placeholder="Search conversations...">
+              <select id="status-filter">
+                <option value="all">All statuses</option>
+                <option value="open">Open</option>
+                <option value="pending">Pending</option>
+                <option value="resolved">Resolved</option>
+              </select>
+            </div>
+            <div id="conversation-list" class="conversation-list"></div>
+          </section>
+
+          <section class="panel chat-panel">
+            <div class="chat-header">
+              <div class="chat-avatar">✧</div>
+              <div><strong id="chat-title">Nexa AI Support</strong><small id="chat-subtitle">Select a conversation to begin</small></div>
+              <div class="chat-header-actions">
+                <select id="conversation-status" aria-label="Conversation status">
+                  <option value="open">Open</option>
+                  <option value="pending">Pending</option>
+                  <option value="resolved">Resolved</option>
+                </select>
+              </div>
+            </div>
+            <div id="message-area" class="message-area">
+              <div class="chat-empty"><div class="welcome-orb">✧</div><h2>Welcome to Nexa</h2><p>Select a conversation or create a new one to start chatting.</p></div>
+            </div>
+            <form id="chat-form" class="chat-composer">
+              <textarea id="message-input" rows="1" placeholder="Message Nexa AI... Ask anything about customer support." disabled></textarea>
+              <div class="composer-bottom"><small>Enter to send · Shift + Enter for a new line</small><button class="button primary" id="send-button" disabled>Send ↑</button></div>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <!-- ANALYTICS -->
+      <section class="page hidden" id="page-analytics">
+        <div class="page-heading"><div><div class="eyebrow">PERFORMANCE</div><h1>Support analytics</h1><p>Conversation metrics based on your saved workspace records.</p></div><button class="button secondary" id="analytics-refresh">↻ Refresh metrics</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total conversations</span><i class="stat-icon purple">▤</i></div><strong id="analytics-total">0</strong><small>All saved records</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Open</span><i class="stat-icon blue">◷</i></div><strong id="analytics-open">0</strong><small>Active conversations</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Pending</span><i class="stat-icon amber">◌</i></div><strong id="analytics-pending">0</strong><small>Awaiting follow-up</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Resolved</span><i class="stat-icon green">✓</i></div><strong id="analytics-resolved">0</strong><small>Completed conversations</small></article>
+        </div>
+        <section class="panel analytics-panel">
+          <div class="panel-heading"><div><h2>Conversation status distribution</h2><p>Share of current conversation records</p></div></div>
+          <div id="analytics-bars" class="analytics-bars"></div>
+        </section>
+        <p class="notice">Analytics are calculated from the current database. Historical trends and response-time metrics require timestamp aggregation and additional backend tracking.</p>
+      </section>
+
+      <!-- CUSTOMERS -->
+      <section class="page hidden" id="page-customers">
+        <div class="page-heading"><div><div class="eyebrow">CUSTOMER RELATIONSHIPS</div><h1>Customer directory</h1><p>Customers appearing in your saved conversations.</p></div></div>
+        <section class="panel">
+          <div class="list-toolbar"><input id="customer-search" type="search" placeholder="Search customers..."><span class="muted" id="customer-total">0 customers</span></div>
+          <div class="table-wrap"><table><thead><tr><th>Customer</th><th>Latest conversation</th><th>Status</th><th>Priority</th></tr></thead><tbody id="customer-table"></tbody></table></div>
+        </section>
+        <p class="notice">This directory is generated from conversation records. A separate customer CRM database is not connected.</p>
+      </section>
+
+      <!-- KNOWLEDGE BASE -->
+      <section class="page hidden" id="page-knowledge">
+        <div class="page-heading"><div><div class="eyebrow">SUPPORT RESOURCES</div><h1>Knowledge base</h1><p>Manage the information used by your support assistant.</p></div></div>
+        <section class="panel knowledge-workspace">
+          <div class="knowledge-form-wrap">
+            <div class="knowledge-icon">◇</div>
+            <div><h2>Add support knowledge</h2><p>Save verified policies, FAQs and support instructions. Nexa searches these articles when preparing relevant answers.</p></div>
+            <form id="knowledge-form" class="knowledge-form">
+              <label>Article title<input id="knowledge-title" maxlength="140" placeholder="e.g. Order tracking policy" required></label>
+              <label>Category<input id="knowledge-category" maxlength="60" value="General" required></label>
+              <label>Article content<textarea id="knowledge-content" rows="5" maxlength="12000" placeholder="Write the approved support guidance..." required></textarea></label>
+              <button class="button primary" type="submit">＋ Save knowledge article</button>
+            </form>
+          </div>
+          <div class="knowledge-list-wrap"><div class="panel-heading"><div><h2>Knowledge library</h2><p id="knowledge-count">Saved reference articles</p></div></div><div id="knowledge-list" class="knowledge-list"><div class="loading-state">Loading knowledge articles...</div></div></div>
+        </section>
+        <p class="notice">Knowledge retrieval uses local keyword matching over articles saved in this workspace. Add only approved, non-sensitive support information. Do not upload customer secrets or credentials.</p>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="page hidden" id="page-settings">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE PREFERENCES</div><h1>Settings</h1><p>Manage your Nexa workspace preferences and service connection.</p></div></div>
+        <div class="settings-grid">
+          <section class="panel settings-panel">
+            <h2>Appearance</h2><p>Customize your workspace display.</p>
+            <label class="setting-line"><span><strong>Theme</strong><small>Choose light or dark appearance.</small></span><select id="setting-theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+          </section>
+          <section class="panel settings-panel">
+            <h2>AI service</h2><p>Current server-side AI configuration.</p>
+            <div class="setting-line"><span><strong>Connection status</strong><small id="settings-ai-status">Checking...</small></span><button class="button secondary" id="check-services">Check connection</button></div>
+            <div class="setting-line"><span><strong>Model</strong><small id="settings-model">Not loaded</small></span></div>
+          </section>
+          <section class="panel settings-panel">
+            <h2>Data & privacy</h2><p>Export your stored conversation records.</p>
+            <div class="setting-line"><span><strong>Conversation export</strong><small>Download your saved records as JSON.</small></span><button class="button secondary" id="settings-export">↓ Export data</button></div>
+          </section>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<div class="modal-backdrop hidden" id="modal-backdrop">
+  <section class="modal">
+    <div class="modal-heading"><h2 id="modal-title">New conversation</h2><button id="modal-close" class="icon-button">×</button></div>
+    <form id="new-conversation-form">
+      <label>Customer name<input id="new-customer-name" maxlength="80" value="Guest Customer" required></label>
+      <label>Conversation subject<input id="new-subject" maxlength="160" placeholder="e.g. Order delivery question" required></label>
+      <label>Priority<select id="new-priority"><option value="normal">Normal</option><option value="low">Low</option><option value="high">High</option><option value="urgent">Urgent</option></select></label>
+      <div class="modal-actions"><button type="button" class="button secondary" id="modal-cancel">Cancel</button><button type="submit" class="button primary">Create conversation</button></div>
+    </form>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/script.js" defer></script>
+</body>
+</html>
