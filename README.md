@@ -1,12 +1,12 @@
 # Nexa | Enterprise AI Customer Support
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:9B83C5,50\:C9B9E8,100\:F1EAFB&text=NEXA&fontColor=4B3B68&fontSize=75&fontAlignY=38&desc=Enterprise%20AI%20Customer%20Support&descAlignY=58&descSize=19](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:9B83C5,50\:C9B9E8,100\:F1EAFB\&text=NEXA\&fontColor=4B3B68\&fontSize=75\&fontAlignY=38\&desc=Enterprise%20AI%20Customer%20Support\&descAlignY=58\&descSize=19)" width="100%" alt="Nexa Header"/> \</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=24&duration=2500&pause=900&color=9B83C5&center=true&vCenter=true&width=750&lines=Intelligent+Customer+Support;AI-Powered+Conversations;Smarter+Support.+Better+Experiences](https://readme-typing-svg.demolab.com?font=Georgia\&weight=600\&size=24\&duration=2500\&pause=900\&color=9B83C5\&center=true\&vCenter=true\&width=750\&lines=Intelligent+Customer+Support;AI-Powered+Conversations;Smarter+Support.+Better+Experiences)" alt="Animated Nexa Introduction"/> \</p>
 
-\<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo"/>   \</a>   \<img src="[https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>   \<img src="[https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge](https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge)" alt="Groq AI"/> \</p>
 
-\<p align="center">   \<strong>An AI-powered customer support platform built to make customer conversations smarter, faster, and more organized.\</strong> \</p>
+
+\<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20DEMO-Visit%20Nexa-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-8B78B5?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-9B83C5?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge](https://img.shields.io/badge/AI-Groq-7656A8?style=for-the-badge)" alt="Groq AI"> \</p>
+
+**An AI-powered customer support platform built to make customer conversations smarter, faster, and more organized.**
 
 ---
 
@@ -45,17 +45,15 @@ The platform integrates the Groq API with a FastAPI backend to deliver an intell
 
 ## ✦ Application Preview
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&height=4&color=0:9B83C5,100\:E8DDF7](https://capsule-render.vercel.app/api?type=rect\&height=4\&color=0:9B83C5,100\:E8DDF7)" width="85%" alt="Lavender Divider"/> \</p>
-
 The Nexa interface follows a soft lavender, cream, and purple visual direction, creating a clean and professional customer support experience.
 
-\<!-- Add your actual application screenshots here when available. -->
+\<!-- Add screenshots here when available -->
 
 ## ✦ Live Deployment
 
-\<p align="center">   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">     \<img src="[https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-9B83C5?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Open Live Application"/>   \</a> \</p>
 
-**Live Application:**
+
+**Live URL:**
 [https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)
 
 ## ✦ Run Locally
@@ -109,7 +107,7 @@ GROQ_MODEL=openai/gpt-oss-20b
 python -m uvicorn app:app --reload --host 127.0.0.1 --port 8080
 ```
 
-Open the application in your browser:
+Open in your browser:
 
 ```text
 http://127.0.0.1:8080
@@ -152,12 +150,13 @@ Nexa-Enterprise-AI-Customer-Support/
 - Authentication and role-based access
 - Advanced support automation
 
+---
+
 ## ✦ Developer
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&height=110&color=0\:E8DDF7,100:9B83C5&text=Developed%20by%20Hania%20Eman&fontColor=4B3B68&fontSize=26&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=110\&color=0\:E8DDF7,100:9B83C5\&text=Developed%20by%20Hania%20Eman\&fontColor=4B3B68\&fontSize=26\&fontAlignY=55)" width="100%" alt="Developed by Hania Eman"/> \</p>
 
-\<p align="center">   \<strong>AI & Data Science | Python Development | Generative AI\</strong>   \<br/>   \<a href="[https://github.com/haniaeman2026-pixel](https://github.com/haniaeman2026-pixel)">GitHub Profile\</a>   \&nbsp; • \&nbsp;   \<a href="[https://nexa-enterprise-ai-customer-support.vercel.app/](https://nexa-enterprise-ai-customer-support.vercel.app/)">Live Project\</a> \</p>
 
-\<p align="center">   \<sub>Designed and developed with a focus on intelligent customer experiences.\</sub> \</p>
+**AI & Data Science | Python Development | Generative AI**
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0\:F1EAFB,100:9B83C5](https://capsule-render.vercel.app/api?type=waving\&height=100\&section=footer\&color=0\:F1EAFB,100:9B83C5)" width="100%" alt="Lavender Footer"/> \</p>
+[GitHub Profile](https://github.com/haniaeman2026-pixel) · [Live Project](https://nexa-enterprise-ai-customer-support.vercel.app/)
+
